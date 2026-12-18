@@ -1,0 +1,28 @@
+# For https://gitlab.com/fdroid/fdroiddata, submitted there as metadata/<applicationId>.yml.
+# File name and applicationId (val appId in app/build.gradle.kts) must match.
+# The applicationId can't change after the first release.
+
+Categories:
+  - Money
+License: GPL-3.0-or-later
+AuthorName: sirphyseter
+SourceCode: https://github.com/sirphyseter/pocket-quest
+IssueTracker: https://github.com/sirphyseter/pocket-quest/issues
+
+AutoName: Pocket Quest
+
+RepoType: git
+Repo: https://github.com/sirphyseter/pocket-quest.git
+
+Builds:
+  - versionName: '1.5'
+    versionCode: 6
+    commit: v1.5
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.5'
+CurrentVersionCode: 6

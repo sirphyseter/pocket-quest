@@ -1,0 +1,4 @@
+* First public version
+* Setup on first start: weekly amount, first week, accounts
+* Default accounts: Cash and Card
+* Backups now hold all settings (format 2). After restoring an older backup, check spreadsheet names and accounts under Hero.

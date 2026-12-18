@@ -1,0 +1,41 @@
+<p>I built Pocket Quest to keep my weekly pocket money in check. Every week starts with a fixed amount. Each purchase I log takes HP off the bar. If I end the week at €0 or more, I get XP, my streak goes up and the rest goes into the vault.</p>
+
+<p><b>Budget</b></p>
+<ul>
+<li>Fixed amount per week, Monday to Sunday</li>
+<li>The amount can change from a given week on or stay open for a while</li>
+<li>Overspending comes off the next week</li>
+<li>Days I forgot to log are listed so I can fill them in later</li>
+</ul>
+
+<p><b>Game</b></p>
+<ul>
+<li>XP, levels, streaks and badges</li>
+<li>Days without spending can be confirmed with a star</li>
+<li>The vault collects what's left, with an optional savings goal</li>
+</ul>
+
+<p><b>Entries and overview</b></p>
+<ul>
+<li>An account for every entry, e.g. cash or a card</li>
+<li>One receipt split across several categories</li>
+<li>Month overview by category and account, six-month trend</li>
+<li>Search by shop, note, amount, category, account and period</li>
+</ul>
+
+<p><b>Import, export, backups</b></p>
+<ul>
+<li>Import bank CSV files (e.g. Sparkasse) or rows from a spreadsheet. I check every line before it's saved, and an import can be undone</li>
+<li>Export entries as tab-separated rows for a spreadsheet</li>
+<li>Daily backup into a folder of my choice, or share one by hand</li>
+<li>Home-screen widget and an optional evening reminder</li>
+</ul>
+
+<p><b>Privacy</b></p>
+<ul>
+<li>No internet permission</li>
+<li>No ads, no tracking, no account</li>
+<li>Data stays on the phone</li>
+</ul>
+
+<p>Free software under the GNU GPL v3 or later.</p>

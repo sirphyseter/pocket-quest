@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Taschengeld" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+    <color name="bg">#17122B</color>
+    <color name="icon_bg">#241C42</color>
+</resources>
